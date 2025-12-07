@@ -1,0 +1,7 @@
+project_id = "dnqtncqrxxlcwfppwxwn"
+
+[functions.ev-assistant]
+verify_jwt = false
+
+[functions.generate-ev-news]
+verify_jwt = false
